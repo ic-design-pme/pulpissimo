@@ -19,9 +19,9 @@
 #
 
 pulp_soc:
-  commit: v2.0.0
+  commit: ade7dd3055ce63229a8f8c855c4d91c8be832823 # example/axi-gcd
   server: https://github.com
-  group:  pulp-platform
+  group:  ic-design-pme
 
 tbtools:
   commit: v0.1
