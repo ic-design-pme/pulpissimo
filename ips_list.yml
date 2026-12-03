@@ -19,9 +19,9 @@
 #
 
 pulp_soc:
-  commit: v2.0.0
+  commit: example/udma-gcd/apb-cfg-regs
   server: https://github.com
-  group:  pulp-platform
+  group:  ic-design-pme
 
 tbtools:
   commit: v0.1
