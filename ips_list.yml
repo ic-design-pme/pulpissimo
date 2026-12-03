@@ -19,7 +19,7 @@
 #
 
 pulp_soc:
-  commit: example/udma-gcd/apb-cfg-regs
+  commit: 09bead9026b5bee8d3ec44329c9989625fbe1ed9 # example/udma-gcd/apb-cfg-regs
   server: https://github.com
   group:  ic-design-pme
 
