@@ -19,7 +19,7 @@
 #
 
 pulp_soc:
-  commit: a355267efe4df01961a1430f86a7202b9a4a96fa # example/udma-gcd/apb-cfg-gcd-itrpt
+  commit: 984999f9458b60cf5597a4757f7fa6e40e397e37 # example/udma-gcd/apb-cfg-gcd-itrpt
   server: https://github.com
   group:  ic-design-pme
 
